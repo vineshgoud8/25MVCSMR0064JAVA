@@ -25,13 +25,13 @@ public class BankAccountEx {
 
         //setting valid balance
         obj.setBalance(100000);
-        System.out.println("balance"+obj.getBalance());
+        System.out.println("Balance:"+obj.getBalance());
 
         //Giving the negative values
         obj.setBalance(-5000);
 
         //balance should be remain unchanges
-        System.out.println("balance"+obj.getBalance());
+        System.out.println("Balance:"+obj.getBalance());
 
         //Direct access is not allowed
         //obj.balance=10000   //compliation Error
